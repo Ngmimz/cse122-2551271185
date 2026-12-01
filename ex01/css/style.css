@@ -7,11 +7,9 @@
     --verse-red: #D30114;
     --rule-color: #88A0DD;
 
-    /* Font hỗ trợ tiếng Việt */
     --font-serif: "Times New Roman", "Noto Serif", serif;
 }
 
-/* Thiết lập chung */
 * {
     box-sizing: border-box;
 }
@@ -21,7 +19,6 @@ html, body {
     padding: 0;
 }
 
-/* Giao diện trang */
 body {
     display: flex;
     justify-content: center;
@@ -32,7 +29,6 @@ body {
     padding: 24px;
 }
 
-/* Khung bài thơ */
 .poem {
     width: 100%;
     max-width: 860px;
@@ -41,7 +37,6 @@ body {
     padding: 24px 20px;
 }
 
-/* Tiêu đề */
 .poem h1 {
     background-color: var(--title-bg);
     color: var(--title-color);
@@ -56,7 +51,6 @@ body {
     margin: 0 0 28px;
 }
 
-/* Các khổ thơ */
 .stanza {
     font-family: var(--font-serif);
     font-style: italic;
@@ -66,17 +60,14 @@ body {
     margin: 0;
 }
 
-/* Khổ thơ màu xanh */
 .stanza--blue {
     color: var(--verse-blue);
 }
 
-/* Khổ thơ màu đỏ */
 .stanza--red {
     color: var(--verse-red);
 }
 
-/* Đường kẻ phân cách */
 .poem hr {
     border: 0;
     border-top: 2px solid var(--rule-color);
