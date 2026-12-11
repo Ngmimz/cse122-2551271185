@@ -3,34 +3,43 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Giới thiệu Công ty Hoa tươi Nhân Ái - bài tập ex05 môn CSE122.">
   <title>Công ty Hoa tươi Nhân Ái</title>
-<link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <main class="container">
-    <h1>Công ty Hoa tươi Nhân Ái</h1>
+  <main class="container" aria-label="Thông tin Công ty Hoa tươi Nhân Ái">
+    <header class="page-header">
+      <h1>Công ty Hoa tươi Nhân Ái</h1>
+    </header>
 
-    <div class="bo-cuc-2-cot">
-      <div class="cot-trai">
-        <img src="images/images.jpg" alt="Hoa hồng">
+    <div class="two-col-layout">
+      <div class="left-col">
+        <img src="images/Rose.gif" alt="Hoa hồng" width="547" height="365" loading="lazy" decoding="async">
       </div>
 
-      <div class="cot-phai">
-        <h2 class="nhan-muc">1. Giới thiệu</h2>
-        <ul class="ds-vuong">
-          <li>Thành lập ngày 25/05/2007</li>
-          <li>Chuyên cung cấp các loại hoa tươi</li>
-          <li>Có trên 20 cửa hàng bán lẻ tại TP.HCM</li>
-          <li>Nhận kết giỏ hoa theo yêu cầu của khách hàng</li>
-        </ul>
+      <div class="right-col">
+        <section class="info-section" aria-labelledby="intro-heading">
+          <h2 id="intro-heading" class="section-label">1. Giới thiệu</h2>
+          <ul class="square-list">
+            <li>Thành lập ngày 25/05/2007</li>
+            <li>Chuyên cung cấp các loại hoa tươi</li>
+            <li>Có trên 20 cửa hàng bán lẻ tại TP.HCM</li>
+            <li>Nhận kết giỏ hoa theo yêu cầu của khách hàng</li>
+          </ul>
+        </section>
 
-        <h2 class="nhan-muc">2. Liên hệ</h2>
-        <ul class="ds-tron">
-          <li>Điện thoại: 84-08-8351056</li>
-          <li>Địa chỉ: 227 Nguyễn Văn Cừ, Quận 5, TP.HCM</li>
-        </ul>
+        <section class="info-section" aria-labelledby="contact-heading">
+          <h2 id="contact-heading" class="section-label">2. Liên hệ</h2>
+          <ul class="circle-list">
+            <li>Điện thoại: 84-08-8351056</li>
+            <li>Địa chỉ: 227 Nguyễn Văn Cừ, Quận 5, TP.HCM</li>
+          </ul>
+        </section>
 
-        <p class="ban-quyen">© Copyright: Công ty Hoa tươi Nhân Ái</p>
+        <footer class="page-footer">
+          <p class="copyright">© Copyright: Công ty Hoa tươi Nhân Ái</p>
+        </footer>
       </div>
     </div>
   </main>
