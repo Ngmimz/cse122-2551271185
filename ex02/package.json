@@ -1,0 +1,12 @@
+{
+  "name": "cse122-ex02",
+  "version": "1.0.0",
+  "description": "Trang quảng cáo \"Hành trình Trung Hoa\" - bài tập ex02 môn CSE122",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx live-server --open=index.html"
+  },
+  "keywords": ["html", "css", "cse122"],
+  "author": "Nguyễn Tiến Minh",
+  "license": "MIT"
+}
