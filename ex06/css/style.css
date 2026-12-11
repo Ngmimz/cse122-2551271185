@@ -1,15 +1,22 @@
+/* ===== Biến màu dùng chung ===== */
 :root {
     --bg-page: #FAF3E0;
     --primary-orange: #E65100;
     --row-odd: #FFFFFF;
     --row-even: #FDF8EF;
     --border-row: #E0D6C2;
+    --text-color: #222222;
     --text-light: #FFFFFF;
 }
 
+* {
+    box-sizing: border-box;
+}
+
 body {
-    font-family: 'Times New Roman', Georgia, serif;
+    font-family: "Times New Roman", Georgia, serif;
     background-color: var(--bg-page);
+    color: var(--text-color);
     margin: 0;
     padding: 20px;
     display: flex;
@@ -24,26 +31,34 @@ body {
     padding: 20px;
 }
 
-h1 {
+/* ===== Tiêu đề ===== */
+.page-header h1 {
     color: var(--primary-orange);
     text-align: center;
     font-size: 26px;
     margin: 0 0 24px;
 }
 
-.bo-cuc {
+/* ===== Bố cục 2 cột ===== */
+.content-layout {
     display: grid;
     grid-template-columns: 340px 1fr;
     gap: 24px;
     align-items: center;
 }
 
-.bo-cuc img {
+.dish-image {
+    margin: 0;
+}
+
+.dish-image img {
     width: 100%;
     height: auto;
     display: block;
+    border-radius: 6px;
 }
 
+/* ===== Bảng danh sách món ăn ===== */
 table {
     width: 100%;
     background-color: var(--row-odd);
@@ -78,4 +93,43 @@ tbody td {
 
 tbody td:first-child {
     text-align: center;
+}
+
+/* ===== Responsive: màn hình nhỏ ===== */
+@media (max-width: 768px) {
+    body {
+        padding: 12px;
+    }
+
+    .container {
+        padding: 12px 4px;
+    }
+
+    .page-header h1 {
+        font-size: 22px;
+        margin-bottom: 16px;
+    }
+
+    .content-layout {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .dish-image img {
+        max-width: 360px;
+        margin: 0 auto;
+    }
+}
+
+/* ===== Dark mode: tự bật khi hệ điều hành/trình duyệt để chế độ tối ===== */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --bg-page: #161411;
+        --primary-orange: #EF6C00;
+        --row-odd: #22201C;
+        --row-even: #2A2722;
+        --border-row: #3D3830;
+        --text-color: #EFECE6;
+        --text-light: #FFFFFF;
+    }
 }
