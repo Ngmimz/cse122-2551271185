@@ -1,66 +1,129 @@
+/* ===== Biến màu dùng chung ===== */
 :root {
-      --title-color: #C2185B;
-      --label-bg: #FFC0CB;
-      --label-text: #000000;
-      --copyright-color: #0000EE;
-    }
+  --bg-color: #FFFFFF;
+  --text-color: #1A1A1A;
+  --title-color: #C2185B;
+  --label-bg: #FFC0CB;
+  --label-text: #000000;
+  --copyright-color: #0000EE;
+  --border-color: #E5E5E5;
+}
 
-    body {
-      font-family: serif;
-      background-color: #FFFFFF;
-      margin: 0;
-      padding: 0;
-    }
+* {
+  box-sizing: border-box;
+}
 
-    .container {
-      max-width: 720px;
-      margin: 24px auto;
-      padding: 0;
-    }
+body {
+  font-family: "Times New Roman", Times, serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  margin: 0;
+  padding: 24px 16px;
+}
 
-    h1 {
-      color: var(--title-color);
-      font-size: 26px;
-      font-weight: bold;
-      text-align: center;
-      margin: 0 0 22px;
-    }
+.container {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 0;
+}
 
-    .bo-cuc-2-cot {
-      display: grid;
-      grid-template-columns: 220px 1fr;
-      gap: 24px;
-    }
+/* ===== Tiêu đề ===== */
+.page-header h1 {
+  color: var(--title-color);
+  font-size: 26px;
+  font-weight: bold;
+  text-align: center;
+  margin: 0 0 22px;
+}
 
-    .cot-trai img {
-      width: 100%;
-      height: auto;
-      display: block;
-    }
+/* ===== Bố cục 2 cột ===== */
+.two-col-layout {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 24px;
+  align-items: start;
+}
 
-    .nhan-muc {
-      display: inline-block;
-      padding: 4px 10px;
-      font-size: 16px;
-      font-weight: bold;
-      background-color: var(--label-bg);
-      color: var(--label-text);
-    }
+.left-col img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 4px;
+}
 
-    .ds-vuong {
-      list-style-type: square;
-      line-height: 1.9;
-      padding-left: 20px;
-    }
+/* ===== Các mục nội dung ===== */
+.info-section {
+  margin-bottom: 16px;
+}
 
-    .ds-tron {
-      list-style-type: circle;
-      line-height: 1.9;
-      padding-left: 20px;
-    }
+.section-label {
+  display: inline-block;
+  margin: 0 0 8px;
+  padding: 4px 10px;
+  font-size: 16px;
+  font-weight: bold;
+  background-color: var(--label-bg);
+  color: var(--label-text);
+}
 
-    .ban-quyen {
-      text-decoration: underline;
-      text-align: center;
-      color: var(--copyright-color);
-    }
+.square-list {
+  list-style-type: square;
+  line-height: 1.9;
+  margin: 0;
+  padding-left: 20px;
+}
+
+.circle-list {
+  list-style-type: circle;
+  line-height: 1.9;
+  margin: 0;
+  padding-left: 20px;
+}
+
+/* ===== Chân trang ===== */
+.page-footer {
+  margin-top: 16px;
+  padding-top: 10px;
+  border-top: 1px solid var(--border-color);
+}
+
+.copyright {
+  margin: 0;
+  text-decoration: underline;
+  text-align: center;
+  color: var(--copyright-color);
+}
+
+/* ===== Responsive: màn hình nhỏ ===== */
+@media (max-width: 600px) {
+  body {
+    padding: 16px 12px;
+  }
+
+  .page-header h1 {
+    font-size: 22px;
+  }
+
+  .two-col-layout {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .left-col img {
+    max-width: 280px;
+    margin: 0 auto;
+  }
+}
+
+/* ===== Dark mode: tự bật khi hệ điều hành/trình duyệt để chế độ tối ===== */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-color: #141518;
+    --text-color: #E6E8EC;
+    --title-color: #F48FB1;
+    --label-bg: #5C2438;
+    --label-text: #FFE4EC;
+    --copyright-color: #82B1FF;
+    --border-color: #2E323A;
+  }
+}
