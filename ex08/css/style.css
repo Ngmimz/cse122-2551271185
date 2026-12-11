@@ -1,6 +1,18 @@
+/* ===== Biến màu dùng chung ===== */
 :root {
-  --mau-xanh: #1565C1;
-  --mau-nen-menu: #F2F7FC;
+  --primary-blue: #1668C1;
+  --menu-bg: #F2F7FC;
+  --page-bg: #E9EDF1;
+  --card-bg: #FFFFFF;
+  --text-color: #222222;
+  --muted-color: #6E7C8B;
+  --border-color: #D8E2EC;
+  --divider-color: #E3E9EF;
+  --text-light: #FFFFFF;
+}
+
+* {
+  box-sizing: border-box;
 }
 
 html {
@@ -10,92 +22,109 @@ html {
 body {
   margin: 0;
   padding: 24px 12px;
-  background-color: #e9edf1;
+  background-color: var(--page-bg);
+  color: var(--text-color);
   font-family: Arial, Helvetica, sans-serif;
 }
 
-.khung-trang {
+.page-wrapper {
   max-width: 900px;
   margin: 0 auto;
-  background-color: #FFFFFF;
+  background-color: var(--card-bg);
   box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
 }
 
-header h1 {
-  color: var(--mau-xanh);
+/* ===== Tiêu đề trang ===== */
+.page-header h1 {
+  color: var(--primary-blue);
   font-size: 24px;
   margin: 0;
   padding: 16px 20px 10px;
-  border-bottom: 3px solid var(--mau-xanh);
+  border-bottom: 3px solid var(--primary-blue);
 }
 
-.bo-cuc {
+/* ===== Bố cục 2 cột: Menu + Nội dung ===== */
+.page-layout {
   display: grid;
   grid-template-columns: 210px 1fr;
 }
 
-.menu {
-  background-color: var(--mau-nen-menu);
+.sidebar {
+  background-color: var(--menu-bg);
   padding: 16px 18px;
-  border-right: 1px solid #d8e2ec;
+  border-right: 1px solid var(--border-color);
 }
 
-.nhan-menu {
-  color: #8a97a5;
+.menu-label {
+  color: var(--muted-color);
   text-transform: uppercase;
   font-size: 12px;
   letter-spacing: 1px;
   margin: 0 0 10px;
 }
 
-.menu ul {
+.sidebar ul {
   list-style: none;
   margin: 0;
   padding: 0;
 }
 
-.menu li {
+.sidebar li {
   margin-bottom: 10px;
 }
 
-.menu a {
-  color: var(--mau-xanh);
+.sidebar a {
+  color: var(--primary-blue);
   text-decoration: none;
+  font-size: 14px;
 }
 
-.menu a:hover {
+.sidebar a:hover,
+.sidebar a.active {
   text-decoration: underline;
+  font-weight: bold;
 }
 
+/* ===== Vùng nội dung chính ===== */
 main {
   padding: 16px 20px 24px;
 }
 
-.bang-muc {
-  background-color: var(--mau-xanh);
-  color: #FFFFFF;
+section {
+  margin-bottom: 18px;
+}
+
+.section-title {
+  background-color: var(--primary-blue);
+  color: var(--text-light);
   font-size: 15px;
   font-weight: bold;
   padding: 6px 12px;
-  margin: 14px 0 12px;
+  margin: 0 0 12px;
 }
 
 article {
   overflow: hidden;
   padding-bottom: 10px;
   margin-bottom: 12px;
-  border-bottom: 1px solid #e3e9ef;
+  border-bottom: 1px solid var(--divider-color);
 }
 
-.anh-phu {
+article:last-of-type {
+  border-bottom: none;
+  margin-bottom: 6px;
+}
+
+.article-thumb {
   float: right;
   width: 140px;
+  height: auto;
   margin: 0 0 8px 16px;
   border-radius: 4px;
 }
 
 article h3 {
-  color: var(--mau-xanh);
+  color: var(--primary-blue);
   font-size: 15px;
   margin: 0 0 6px;
 }
@@ -106,21 +135,64 @@ article p {
   margin: 0 0 6px;
 }
 
-.ve-dau-trang {
+.back-to-top {
   display: block;
   clear: both;
   text-align: right;
   font-size: 12px;
-  color: var(--mau-xanh);
+  color: var(--primary-blue);
+  text-decoration: none;
+  margin-top: 4px;
 }
 
+.back-to-top:hover {
+  text-decoration: underline;
+}
+
+/* ===== Chân trang ===== */
+.page-footer {
+  padding: 12px 20px;
+  border-top: 1px solid var(--border-color);
+  text-align: center;
+  font-size: 13px;
+  color: var(--muted-color);
+}
+
+.page-footer p {
+  margin: 0;
+}
+
+/* ===== Responsive: màn hình nhỏ ===== */
 @media (max-width: 600px) {
-  .bo-cuc {
+  body {
+    padding: 12px 8px;
+  }
+
+  .page-layout {
     grid-template-columns: 1fr;
   }
 
-  .menu {
+  .sidebar {
     border-right: none;
-    border-bottom: 1px solid #d8e2ec;
+    border-bottom: 1px solid var(--border-color);
+  }
+
+  .article-thumb {
+    width: 110px;
+  }
+}
+
+/* ===== Dark mode: tự bật khi hệ điều hành/trình duyệt để chế độ tối ===== */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --primary-blue: #4DA3FF;
+    --menu-bg: #18222F;
+    --page-bg: #101419;
+    --card-bg: #161B22;
+    --text-color: #E6EDF3;
+    --muted-color: #9BA7B4;
+    --border-color: #2B3542;
+    --divider-color: #252E3A;
+    --text-light: #0D1117;
   }
 }
