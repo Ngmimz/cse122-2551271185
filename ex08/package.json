@@ -1,0 +1,12 @@
+{
+  "name": "cse122-ex08",
+  "version": "1.0.0",
+  "description": "Ai? Cái gì? Ở đâu? - bài tập ex08 môn CSE122",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx live-server --open=index.html"
+  },
+  "keywords": ["html", "css", "javascript", "cse122"],
+  "author": "Nguyễn Tiến Minh",
+  "license": "MIT"
+}
