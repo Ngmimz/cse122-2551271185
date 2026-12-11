@@ -1,0 +1,12 @@
+{
+  "name": "cse122-ex05",
+  "version": "1.0.0",
+  "description": "Công ty Hoa tươi Nhân Ái - bài tập ex05 môn CSE122",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx live-server --open=index.html"
+  },
+  "keywords": ["html", "css", "cse122"],
+  "author": "Nguyễn Tiến Minh",
+  "license": "MIT"
+}
