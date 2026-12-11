@@ -1,84 +1,149 @@
+/* ===== Biến màu dùng chung ===== */
 :root {
-  --primary-blue: #1565C0;
-  --dropcap-red: #C62828;
-  --text-white: #FFFFFF;
-  --bg-page: #F5F7FA;
-  --bg-card: #FFFFFF;
-  --text-body: #1a1a1a;
-}
-
-* {
-  box-sizing: border-box;
+    --primary-color: #1565C0;    /* xanh dương: tiêu đề h1, nền h2 */
+    --accent-color: #C62828;     /* đỏ: drop cap */
+    --bg-color: #ffffff;
+    --text-color: #222;
+    --text-light: #ffffff;
+    --border-color: #e0e0e0;     /* đường kẻ trên footer */
+    --muted-color: #666666;      /* chữ phụ ở footer */
 }
 
 body {
-  margin: 0;
-  padding: 0 16px;
-  background-color: var(--bg-page);
-  color: var(--text-body);
-  font-family: "Times New Roman", Times, serif;
-  line-height: 1.75;
+    /* Giữ Times New Roman theo đề, thêm font dự phòng hỗ trợ tốt tiếng Việt */
+    font-family: "Times New Roman", Times, "Noto Serif", Georgia, serif;
+    background: var(--bg-color);
+    color: var(--text-color);
+    margin: 0;
+    padding: 24px 16px;
 }
 
-.bai-viet {
-  max-width: 800px;
-  margin: 24px auto;
-  padding: 28px;
-  background-color: var(--bg-card);
-  border-radius: 10px;
-  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+.article {
+    max-width: 760px;
+    margin: 0 auto;
 }
 
 h1 {
-  margin: 0 0 16px;
-  color: var(--primary-blue);
-  font-size: 26px;
-  font-weight: bold;
-  text-align: center;
-  text-transform: uppercase;
-  line-height: 1.3;
+    color: var(--primary-color);
+    font-size: 26px;
+    text-align: center;
+    text-transform: uppercase;
+    margin: 16px 0;
+    line-height: 1.3;
 }
 
 h1 span {
-  display: block;
-  font-size: 0.7em;
-  margin-top: 4px;
+    display: block;
+    font-size: 0.7em;
 }
 
-.anh-banner {
-  display: block;
-  width: 100%;
-  max-height: 280px;
-  object-fit: cover;
-  border-radius: 8px;
-  margin: 16px 0;
+/* ===== Ảnh banner (figure) ===== */
+.banner {
+    margin: 16px 0;
 }
 
-.tieu-de-phu {
-  background-color: var(--primary-blue);
-  color: var(--text-white);
-  text-align: right;
-  padding: 8px 16px;
-  margin: 18px 0;
-  font-weight: normal;
-  font-size: 0.95rem;
+.banner img {
+    display: block;
+    width: 100%;
+    height: auto;                /* giữ tỉ lệ theo width/height khai báo trong HTML */
+    aspect-ratio: 760 / 280;    /* giữ dải ảnh cùng tỉ lệ trên mọi màn hình */
+    object-fit: cover;
+    border-radius: 8px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hiệu ứng transform: phóng nhẹ ảnh khi rê chuột */
+.banner img:hover {
+    transform: scale(1.02);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+.banner figcaption {
+    margin-top: 8px;
+    font-size: 13px;
+    font-style: italic;
+    text-align: center;
+    color: var(--muted-color);
 }
 
 p {
-  margin: 0 0 16px;
-  text-align: justify;
+    font-size: 15px;
+    line-height: 1.9;
+    text-align: justify;
+    margin: 16px 0;
 }
 
-.bai-viet p:last-child {
-  margin-bottom: 0;
+section p::first-letter {
+    float: left;
+    color: var(--accent-color);
+    font-size: 3rem;
+    font-weight: bold;
+    line-height: 0.85;
+    padding: 0.1rem 0.35rem 0 0;
 }
 
-p::first-letter {
-  color: var(--dropcap-red);
-  font-family: "Times New Roman", Times, serif;
-  font-size: 3.1rem;
-  font-weight: bold;
-  float: left;
-  line-height: 0.85;
-  padding: 0.1rem 0.45rem 0 0;
+/* ===== Tiêu đề phụ ===== */
+.subheading {
+    background: var(--primary-color);
+    color: var(--text-light);
+    text-align: right;
+    font-size: 15px;
+    font-weight: normal;
+    padding: 8px 16px;
+    margin: 24px 0;
+}
+
+/* ===== Footer ===== */
+.page-footer {
+    margin-top: 28px;
+    padding-top: 12px;
+    border-top: 1px solid var(--border-color);
+}
+
+.page-footer p {
+    margin: 0;
+    font-size: 13px;
+    text-align: center;
+    color: var(--muted-color);
+}
+
+/* ===== Màn hình nhỏ (điện thoại) ===== */
+@media (max-width: 600px) {
+    body {
+        padding: 16px 12px;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+
+    .banner img {
+        aspect-ratio: 16 / 9;       /* màn hình hẹp: ảnh cao hơn để không bị cắt quá nhiều */
+    }
+
+    p {
+        font-size: 15px;
+        line-height: 1.8;
+    }
+
+    /* Drop cap nhỏ lại để không chồng dòng trên màn hình hẹp */
+    section p::first-letter {
+        font-size: 2.4rem;
+        line-height: 0.9;
+        padding: 0.15rem 0.3rem 0 0;
+    }
+
+    .subheading {
+        padding: 8px 12px;
+    }
+}
+
+/* ===== Dark mode: tự bật khi hệ điều hành/trình duyệt để chế độ tối ===== */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --bg-color: #121417;
+        --text-color: #E4E6EB;
+        --border-color: #2f343b;
+        --muted-color: #9aa0a6;
+    }
 }
