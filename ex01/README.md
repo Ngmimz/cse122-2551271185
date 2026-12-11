@@ -55,6 +55,6 @@ Không cần cài đặt thư viện hay công cụ build nào.
 
 ## Author
 
-- Họ tên: Nguyễn Tuấn Long
-- MSSV: 2551271178
+- Họ tên: Nguyễn Tiến Minh
+- MSSV: 2551271185
 - Môn học: CSE122
