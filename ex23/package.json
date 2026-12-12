@@ -1,0 +1,8 @@
+{
+  "name": "cse122-ex23",
+  "version": "1.0.0",
+  "description": "Bài 23 - Thư viện ảnh hiệu ứng Hover bằng CSS3",
+  "main": "index.html",
+  "author": "Nguyễn Tiến Minh (2551271185)",
+  "license": "MIT"
+}
