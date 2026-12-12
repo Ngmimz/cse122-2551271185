@@ -1,18 +1,30 @@
+/* ===== Biến màu dùng chung ===== */
 :root {
-  --mau-xanh: #1565C0;
-  --mau-xanh-dam: #0d3f7a;
-  --mau-ke: #e3ebf5;
-  --mau-nen-chip: #E3F0FC;
+  --primary-blue: #1565C0;
+  --primary-blue-dark: #0D3F7A;
+  --divider-color: #E3EBF5;
+  --chip-bg: #E3F0FC;
+  --bg-page: #EEF1F5;
+  --bg-card: #FFFFFF;
+  --text-color: #222222;
+  --muted-color: #5F6368;
+  --text-light: #FFFFFF;
+}
+
+* {
+  box-sizing: border-box;
 }
 
 body {
   margin: 0;
   padding: 32px 12px;
-  background-color: #eef1f5;
+  background-color: var(--bg-page);
+  color: var(--text-color);
   font-family: Arial, Helvetica, sans-serif;
 }
 
-.the-cv {
+/* ===== Khung CV 2 cột ===== */
+.cv-card {
   width: 860px;
   max-width: 100%;
   margin: 0 auto;
@@ -20,13 +32,14 @@ body {
   display: grid;
   grid-template-columns: 280px 1fr;
   overflow: hidden;
-  background-color: #FFFFFF;
+  background-color: var(--bg-card);
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
 }
 
-.cot-trai {
-  background: linear-gradient(180deg, var(--mau-xanh), var(--mau-xanh-dam));
-  color: #FFFFFF;
+/* ===== Cột trái: Thông tin cá nhân ===== */
+.sidebar {
+  background: linear-gradient(180deg, var(--primary-blue), var(--primary-blue-dark));
+  color: var(--text-light);
   padding: 28px 22px;
   text-align: center;
 }
@@ -34,8 +47,8 @@ body {
 .avatar {
   width: 110px;
   height: 110px;
-  background-color: #FFFFFF;
-  color: var(--mau-xanh);
+  background-color: var(--text-light);
+  color: var(--primary-blue);
   border-radius: 50%;
   display: flex;
   align-items: center;
@@ -45,71 +58,129 @@ body {
   margin: 0 auto 16px;
 }
 
-.cot-trai h1 {
+.profile-header h1 {
   font-size: 20px;
   margin: 0 0 4px;
 }
 
-.chuc-danh {
+.subtitle {
   font-size: 13px;
-  opacity: 0.85;
+  opacity: 0.9;
   margin: 0 0 18px;
 }
 
-.lien-he {
+.contact-list {
   list-style: none;
   margin: 0;
   padding: 0;
   text-align: left;
   font-size: 13px;
+  line-height: 1.5;
 }
 
-.lien-he li {
+.contact-list li {
   margin-bottom: 10px;
 }
 
-.cot-phai {
+.contact-list a {
+  color: var(--text-light);
+  text-decoration: none;
+}
+
+.contact-list a:hover {
+  text-decoration: underline;
+}
+
+/* ===== Cột phải: Nội dung chi tiết ===== */
+.cv-main {
   padding: 24px 28px;
 }
 
-.cot-phai h3 {
-  color: var(--mau-xanh);
+.cv-main h2 {
+  color: var(--primary-blue);
   font-size: 16px;
-  border-bottom: 2px solid var(--mau-ke);
+  border-bottom: 2px solid var(--divider-color);
   padding-bottom: 6px;
-  margin: 16px 0 10px;
+  margin: 18px 0 10px;
 }
 
-.cot-phai section:first-child h3 {
+.cv-main section:first-child h2 {
   margin-top: 0;
 }
 
-.cot-phai p {
+.cv-main p {
   font-size: 14px;
   line-height: 1.6;
   margin: 0 0 8px;
 }
 
-.ds-chip {
+.chip-list {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
 }
 
 .chip {
-  background-color: var(--mau-nen-chip);
-  color: var(--mau-xanh);
+  background-color: var(--chip-bg);
+  color: var(--primary-blue);
   border-radius: 999px;
   padding: 5px 14px;
   font-size: 13px;
+  font-weight: 500;
 }
 
-.lien-ket a {
-  color: var(--mau-xanh);
+.social-links a {
+  color: var(--primary-blue);
+  text-decoration: none;
 }
 
+.social-links a:hover {
+  text-decoration: underline;
+}
+
+/* ===== Chân trang ===== */
+.cv-footer {
+  margin-top: 22px;
+  padding-top: 10px;
+  border-top: 1px solid var(--divider-color);
+}
+
+.cv-footer p {
+  margin: 0;
+  font-size: 12px;
+  color: var(--muted-color);
+  text-align: center;
+}
+
+/* ===== Responsive: màn hình nhỏ ===== */
 @media (max-width: 600px) {
-  .the-cv {
+  body {
+    padding: 16px 8px;
+  }
+
+  .cv-card {
     grid-template-columns: 1fr;
+  }
+
+  .cv-main {
+    padding: 20px 18px;
+  }
+}
+
+/* ===== Dark mode: đổi nền trang và thẻ CV, giữ nguyên gradient cột trái ===== */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-page: #101419;
+    --bg-card: #181E26;
+    --text-color: #E6EDF3;
+    --muted-color: #9BA7B4;
+    --divider-color: #2A3442;
+    --chip-bg: #1E324A;
+  }
+
+  .cv-main h2,
+  .chip,
+  .social-links a {
+    color: #6BB4FF;
   }
 }
