@@ -3,64 +3,58 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Bài 22 - Chuyển đổi chế độ Sáng / Tối bằng CSS Variables và JavaScript với hiệu ứng chuyển màu mượt mà.">
+  <meta name="description" content="Bài 22 - Chuyển đổi chế độ Tối / Sáng bằng CSS Variables (:root, .toi) và JavaScript.">
   <title>Bài 22 — Chế độ Tối / Sáng</title>
   <link rel="stylesheet" href="css/style.css">
   <script src="js/main.js" defer></script>
 </head>
-<body>
+<body class="toi">
   <div class="page-wrapper">
     <header class="top-bar">
-      <div>
-        <h1 class="page-title">Chế độ Tối / Sáng</h1>
-        <p class="page-subtitle">Ứng dụng CSS Variables kết hợp JavaScript để chuyển đổi giao diện mượt mà.</p>
-      </div>
+      <h1 class="page-title">Chế độ Tối / Sáng</h1>
       <button
         type="button"
         id="theme-toggle"
-        class="theme-toggle"
+        class="theme-switch"
         role="switch"
-        aria-checked="false"
-        aria-label="Chuyển đổi chế độ Sáng và Tối"
+        aria-checked="true"
+        aria-label="Bật hoặc tắt chế độ Tối"
       >
-        <span class="toggle-track">
-          <span class="toggle-thumb"></span>
-        </span>
-        <span id="toggle-label" class="toggle-label">Chế độ Sáng</span>
+        <span class="switch-thumb"></span>
       </button>
     </header>
 
     <main>
-      <section class="cards-grid" aria-label="Ba nguyên lý xây dựng chế độ Sáng và Tối">
+      <section class="cards-stack" aria-label="Ba nguyên lý chuyển đổi chế độ Tối và Sáng">
         <article class="info-card">
           <h2 class="card-title">Biến CSS (CSS Variables)</h2>
           <p class="card-text">
-            Toàn bộ màu nền, màu chữ, đường viền và màu nhấn được khai báo tập trung trong <code>:root</code> và ghi đè chỉ bằng một lớp <code>body.dark</code> / <code>body.toi</code>.
+            Toàn bộ màu sắc được khai báo trong <code>:root</code> và ghi đè bằng class <code>.toi</code>.
           </p>
         </article>
 
         <article class="info-card">
           <h2 class="card-title">Chuyển đổi bằng JavaScript</h2>
           <p class="card-text">
-            Khi nhấn nút công tắc, JavaScript gọi <code>classList.toggle()</code> để bật hoặc tắt chế độ tối và lưu lựa chọn người dùng vào <code>localStorage</code>.
+            Nút gạt thêm/bỏ class <code>.toi</code> trên <code>&lt;body&gt;</code> &mdash; mọi thành phần tự đổi màu.
           </p>
         </article>
 
         <article class="info-card">
           <h2 class="card-title">Chuyển màu mượt</h2>
           <p class="card-text">
-            Thuộc tính <code>transition</code> trên <code>background-color</code>, <code>color</code> và <code>border-color</code> giúp giao diện đổi sắc thái dịu mắt, không bị giật cục.
+            Dùng <code>transition</code> để màu nền và chữ chuyển dần, không bị giật.
           </p>
         </article>
       </section>
 
-      <div class="status-banner" aria-live="polite">
-        <p id="mode-status">Đây là giao diện ở chế độ <strong>SÁNG</strong>.</p>
-      </div>
+      <p id="mode-status" class="mode-status" aria-live="polite">
+        Đây là giao diện ở chế độ TỐI (đang bật).
+      </p>
     </main>
 
     <footer class="page-footer">
-      <p>&copy; 2026 Nguyễn Tiến Minh — MSSV: 2551271185 — CSE122</p>
+      <p>&copy; 2026 Nguyễn Tiến Minh &mdash; MSSV: 2551271185 &mdash; CSE122</p>
     </footer>
   </div>
 </body>
