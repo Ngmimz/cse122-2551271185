@@ -1,0 +1,8 @@
+{
+  "name": "cse122-ex22",
+  "version": "1.0.0",
+  "description": "Bài 22 - Chế độ Sáng / Tối bằng CSS Variables và JavaScript",
+  "main": "index.html",
+  "author": "Nguyễn Tiến Minh (2551271185)",
+  "license": "MIT"
+}
