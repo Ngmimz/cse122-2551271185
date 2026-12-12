@@ -1,0 +1,8 @@
+{
+  "name": "cse122-ex16",
+  "version": "1.0.0",
+  "description": "Bài 16 - Danh sách việc cần làm bằng JavaScript",
+  "main": "index.html",
+  "author": "Nguyễn Tiến Minh (2551271185)",
+  "license": "MIT"
+}
