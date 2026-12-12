@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Bài 13 - Đồng hồ số hiển thị giờ phút giây bằng hình ảnh GIF và lời chào tự động bằng JavaScript.">
+  <title>Bài 13 — Đồng hồ số</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <div class="page-wrapper">
+    <header class="page-header">
+      <h1 class="page-title">Đồng hồ số</h1>
+      <p class="page-subtitle">Hiển thị thời gian thực theo định dạng hh:mm:ss bằng hình ảnh chữ số.</p>
+    </header>
+
+    <main class="clock-container">
+      <section class="clock-panel" aria-label="Đồng hồ kỹ thuật số">
+        <div class="clock-screen" role="timer" aria-live="off">
+          <img id="h1" src="images/00.gif" alt="Chữ số hàng chục của giờ" width="16" height="21" class="clock-digit">
+          <img id="h2" src="images/00.gif" alt="Chữ số hàng đơn vị của giờ" width="16" height="21" class="clock-digit">
+          <img src="images/haicham.gif" alt="Dấu hai chấm" width="16" height="21" class="clock-colon">
+          <img id="m1" src="images/00.gif" alt="Chữ số hàng chục của phút" width="16" height="21" class="clock-digit">
+          <img id="m2" src="images/00.gif" alt="Chữ số hàng đơn vị của phút" width="16" height="21" class="clock-digit">
+          <img src="images/haicham.gif" alt="Dấu hai chấm" width="16" height="21" class="clock-colon">
+          <img id="s1" src="images/00.gif" alt="Chữ số hàng chục của giây" width="16" height="21" class="clock-digit">
+          <img id="s2" src="images/00.gif" alt="Chữ số hàng đơn vị của giây" width="16" height="21" class="clock-digit">
+        </div>
+        <p id="clock-greeting" class="greeting-box" aria-live="polite">Chào buổi sáng</p>
+        <p id="clock-date" class="date-text"></p>
+      </section>
+    </main>
+
+    <footer class="page-footer">
+      <p>&copy; 2026 Nguyễn Tiến Minh — MSSV: 2551271185 — CSE122</p>
+    </footer>
+  </div>
+</body>
+</html>
