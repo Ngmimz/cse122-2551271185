@@ -1,0 +1,8 @@
+{
+  "name": "cse122-ex15",
+  "version": "1.0.0",
+  "description": "Bài 15 - Máy tính đơn giản bằng JavaScript",
+  "main": "index.html",
+  "author": "Nguyễn Tiến Minh (2551271185)",
+  "license": "MIT"
+}
