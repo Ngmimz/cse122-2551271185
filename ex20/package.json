@@ -1,0 +1,8 @@
+{
+  "name": "cse122-ex20",
+  "version": "1.0.0",
+  "description": "Bài 20 - Hiệu ứng ảnh với CSS Filter",
+  "main": "index.html",
+  "author": "Nguyễn Tiến Minh (2551271185)",
+  "license": "MIT"
+}
