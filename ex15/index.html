@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Bài 15 - Ứng dụng máy tính đơn giản bằng HTML5, CSS3 và JavaScript hỗ trợ bàn phím.">
+  <title>Bài 15 — Máy tính đơn giản</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <div class="page-wrapper">
+    <header class="page-header">
+      <h1 class="page-title">Máy tính đơn giản</h1>
+      <p class="page-subtitle">Hỗ trợ các phép toán cơ bản, dấu ngoặc, phần trăm và nhập trực tiếp từ bàn phím.</p>
+    </header>
+
+    <main>
+      <section class="calculator" aria-label="Máy tính cầm tay">
+        <div class="calc-display" aria-live="polite">
+          <div id="calc-expression" class="calc-expression">12 + 8 × 3</div>
+          <div id="calc-result" class="calc-result">36</div>
+        </div>
+
+        <div class="calc-keypad" role="group" aria-label="Bàn phím máy tính">
+          <button type="button" class="btn btn-clear" data-action="clear">C</button>
+          <button type="button" class="btn btn-operator" data-action="paren">( )</button>
+          <button type="button" class="btn btn-operator" data-value="%">%</button>
+          <button type="button" class="btn btn-operator" data-value="/">÷</button>
+
+          <button type="button" class="btn btn-number" data-value="7">7</button>
+          <button type="button" class="btn btn-number" data-value="8">8</button>
+          <button type="button" class="btn btn-number" data-value="9">9</button>
+          <button type="button" class="btn btn-operator" data-value="*">×</button>
+
+          <button type="button" class="btn btn-number" data-value="4">4</button>
+          <button type="button" class="btn btn-number" data-value="5">5</button>
+          <button type="button" class="btn btn-number" data-value="6">6</button>
+          <button type="button" class="btn btn-operator" data-value="-">−</button>
+
+          <button type="button" class="btn btn-number" data-value="1">1</button>
+          <button type="button" class="btn btn-number" data-value="2">2</button>
+          <button type="button" class="btn btn-number" data-value="3">3</button>
+          <button type="button" class="btn btn-operator" data-value="+">+</button>
+
+          <button type="button" class="btn btn-number btn-zero" data-value="0">0</button>
+          <button type="button" class="btn btn-number" data-value=".">.</button>
+          <button type="button" class="btn btn-equals" data-action="equals">=</button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="page-footer">
+      <p>&copy; 2026 Nguyễn Tiến Minh — MSSV: 2551271185 — CSE122</p>
+    </footer>
+  </div>
+</body>
+</html>
