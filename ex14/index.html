@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Bài 14 - Trang giới thiệu 6 kỳ quan thiên nhiên Việt Nam với bố cục lưới 3 cột và tương tác xem ảnh chi tiết.">
+  <title>Bài 14 — 6 kỳ quan thiên nhiên Việt Nam</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <header class="hero-banner">
+    <div class="container">
+      <h1 class="banner-title">6 kỳ quan thiên nhiên Việt Nam</h1>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <p class="intro-text">
+      Việt Nam sở hữu nhiều kỳ quan thiên nhiên được thế giới công nhận — từ vịnh biển, hang động đến núi cao và miền sông nước.
+    </p>
+
+    <section class="wonders-grid" aria-label="Danh sách 6 kỳ quan thiên nhiên Việt Nam">
+      <article class="wonder-card" data-title="1. Vịnh Hạ Long" data-desc="Gần 2.000 đảo đá vôi, Di sản thiên nhiên thế giới, thuộc Quảng Ninh.">
+        <figure class="wonder-figure">
+          <img src="images/1-vinh-ha-long.jpg" alt="Toàn cảnh Vịnh Hạ Long" width="1280" height="855">
+          <figcaption class="wonder-caption">
+            <h2 class="wonder-title">1. Vịnh Hạ Long</h2>
+            <p class="wonder-desc">Gần 2.000 đảo đá vôi, Di sản thiên nhiên thế giới, thuộc Quảng Ninh.</p>
+          </figcaption>
+        </figure>
+      </article>
+
+      <article class="wonder-card" data-title="2. Hang Sơn Đoòng" data-desc="Hang động tự nhiên lớn nhất thế giới, thuộc Quảng Bình.">
+        <figure class="wonder-figure">
+          <img src="images/2-son-doong.jpg" alt="Bên trong Hang Sơn Đoòng" width="768" height="1024">
+          <figcaption class="wonder-caption">
+            <h2 class="wonder-title">2. Hang Sơn Đoòng</h2>
+            <p class="wonder-desc">Hang động tự nhiên lớn nhất thế giới, thuộc Quảng Bình.</p>
+          </figcaption>
+        </figure>
+      </article>
+
+      <article class="wonder-card" data-title="3. Thác Bản Giốc" data-desc="Thác nước đẹp nhất Việt Nam, nằm ở Cao Bằng.">
+        <figure class="wonder-figure">
+          <img src="images/3-thac-ban-gioc.jpg" alt="Thác Bản Giốc hùng vĩ ở Cao Bằng" width="1280" height="960">
+          <figcaption class="wonder-caption">
+            <h2 class="wonder-title">3. Thác Bản Giốc</h2>
+            <p class="wonder-desc">Thác nước đẹp nhất Việt Nam, nằm ở Cao Bằng.</p>
+          </figcaption>
+        </figure>
+      </article>
+
+      <article class="wonder-card" data-title="4. Fansipan" data-desc='&ldquo;Mái nhà Đông Dương&rdquo;, cao 3.147 m, thuộc Lào Cai.'>
+        <figure class="wonder-figure">
+          <img src="images/4-fansipan.jpg" alt="Đỉnh núi Fansipan trong biển mây" width="1280" height="854">
+          <figcaption class="wonder-caption">
+            <h2 class="wonder-title">4. Fansipan</h2>
+            <p class="wonder-desc">&ldquo;Mái nhà Đông Dương&rdquo;, cao 3.147 m, thuộc Lào Cai.</p>
+          </figcaption>
+        </figure>
+      </article>
+
+      <article class="wonder-card" data-title="5. Đồng bằng sông Cửu Long" data-desc="Vựa lúa, miệt vườn sông nước trù phú miền Nam.">
+        <figure class="wonder-figure">
+          <img src="images/5-mekong.jpg" alt="Khung cảnh sông nước Đồng bằng sông Cửu Long" width="1280" height="853">
+          <figcaption class="wonder-caption">
+            <h2 class="wonder-title">5. Đồng bằng sông Cửu Long</h2>
+            <p class="wonder-desc">Vựa lúa, miệt vườn sông nước trù phú miền Nam.</p>
+          </figcaption>
+        </figure>
+      </article>
+
+      <article class="wonder-card" data-title="6. Động Phong Nha" data-desc="Hệ thống hang động kỳ vĩ, Di sản thiên nhiên thế giới.">
+        <figure class="wonder-figure">
+          <img src="images/6-phong-nha.jpg" alt="Khối thạch nhũ trong Động Phong Nha" width="1280" height="763">
+          <figcaption class="wonder-caption">
+            <h2 class="wonder-title">6. Động Phong Nha</h2>
+            <p class="wonder-desc">Hệ thống hang động kỳ vĩ, Di sản thiên nhiên thế giới.</p>
+          </figcaption>
+        </figure>
+      </article>
+    </section>
+  </main>
+
+  <div id="lightbox" class="lightbox" hidden role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+    <div class="lightbox-content">
+      <button type="button" id="lightbox-close" class="lightbox-close" aria-label="Đóng cửa sổ xem ảnh">&times;</button>
+      <img id="lightbox-img" src="" alt="" class="lightbox-img">
+      <h2 id="lightbox-title" class="lightbox-title"></h2>
+      <p id="lightbox-desc" class="lightbox-desc"></p>
+    </div>
+  </div>
+
+  <footer class="page-footer">
+    <div class="container">
+      <p>&copy; 2026 Nguyễn Tiến Minh — MSSV: 2551271185 — CSE122</p>
+    </div>
+  </footer>
+</body>
+</html>
