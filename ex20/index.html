@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Bài 20 - Demo 13 hiệu ứng ảnh bằng CSS Filter, Transform và SVG Filter kết hợp JavaScript.">
+  <title>Bài 20 — Hiệu ứng ảnh với CSS Filter</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <svg class="svg-defs" aria-hidden="true" focusable="false">
+    <defs>
+      <filter id="wave-filter">
+        <feTurbulence type="turbulence" baseFrequency="0.02 0.06" numOctaves="2" result="turbulence"></feTurbulence>
+        <feDisplacementMap in="SourceGraphic" in2="turbulence" scale="16" xChannelSelector="R" yChannelSelector="G"></feDisplacementMap>
+      </filter>
+    </defs>
+  </svg>
+
+  <div class="page-wrapper">
+    <header class="page-header">
+      <h1 class="page-title">Hiệu ứng ảnh với CSS Filter</h1>
+      <p class="page-subtitle">Nhấn vào các nút bên dưới để áp dụng hoặc tắt từng hiệu ứng ảnh tức thời.</p>
+    </header>
+
+    <main class="filter-card">
+      <figure class="preview-stage">
+        <img
+          id="rose-image"
+          src="images/hoahong.gif"
+          alt="Hoa hồng nghệ thuật minh họa hiệu ứng CSS Filter"
+          width="400"
+          height="400"
+          class="preview-image effect-gray"
+        >
+        <figcaption class="special-text">Special For You</figcaption>
+      </figure>
+
+      <section class="controls-panel" aria-label="Bảng chọn hiệu ứng ảnh">
+        <div id="effect-buttons" class="button-grid">
+          <button type="button" class="effect-btn active" data-effect="effect-gray">Gray</button>
+          <button type="button" class="effect-btn" data-effect="effect-xray">Xray</button>
+          <button type="button" class="effect-btn" data-effect="effect-invert">Invert</button>
+          <button type="button" class="effect-btn" data-effect="effect-fliph">FlipH</button>
+          <button type="button" class="effect-btn" data-effect="effect-flipv">FlipV</button>
+          <button type="button" class="effect-btn" data-effect="effect-glow">Glow</button>
+          <button type="button" class="effect-btn" data-effect="effect-shadow">Shadow</button>
+          <button type="button" class="effect-btn" data-effect="effect-boldshadow">Bold Shadow</button>
+          <button type="button" class="effect-btn" data-effect="effect-dropshadow">DropShadow</button>
+          <button type="button" class="effect-btn" data-effect="effect-blur">Blur</button>
+          <button type="button" class="effect-btn" data-effect="effect-wave">Wave</button>
+          <button type="button" class="effect-btn" data-effect="effect-mask">Mask</button>
+          <button type="button" class="effect-btn" data-effect="effect-alpha">Alpha</button>
+        </div>
+        <p id="active-effect-label" class="status-label" aria-live="polite">Hiệu ứng hiện tại: Gray</p>
+      </section>
+    </main>
+
+    <footer class="page-footer">
+      <p>&copy; 2026 Nguyễn Tiến Minh — MSSV: 2551271185 — CSE122</p>
+    </footer>
+  </div>
+</body>
+</html>
