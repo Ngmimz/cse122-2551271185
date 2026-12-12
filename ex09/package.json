@@ -1,0 +1,12 @@
+{
+  "name": "cse122-ex09",
+  "version": "1.0.0",
+  "description": "Hồ sơ cá nhân (CV) Nguyễn Văn An - bài tập ex09 môn CSE122",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx live-server --open=index.html"
+  },
+  "keywords": ["html", "css", "cv", "cse122"],
+  "author": "Nguyễn Tiến Minh",
+  "license": "MIT"
+}
