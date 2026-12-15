@@ -1,124 +1,215 @@
 :root {
-  --mau-xanh-dam: #0f766e;
-  --mau-vien: #cbd5e1;
-  --mau-nen-nut-phu: #e2e8f0;
+  --color-primary: #0F766E;
+  --color-primary-hover: #115E59;
+  --color-border: #CBD5E1;
+  --color-btn-secondary: #E2E8F0;
+  --color-btn-secondary-hover: #CBD5E1;
+  --color-bg-page: #EEF2F5;
+  --color-bg-card: #FFFFFF;
+  --color-bg-input: #FFFFFF;
+  --color-text: #1E293B;
+  --color-label: #334155;
+  --color-muted: #64748B;
+  --shadow-card: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+* {
+  box-sizing: border-box;
 }
 
 body {
   margin: 0;
   padding: 32px 12px;
-  background-color: #eef2f5;
+  background-color: var(--color-bg-page);
+  color: var(--color-text);
   font-family: Arial, Helvetica, sans-serif;
 }
 
-.the-form {
+.page-wrapper {
   width: 660px;
   max-width: 100%;
   margin: 0 auto;
-  background-color: #FFFFFF;
-  border-radius: 12px;
-  overflow: hidden;
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
 }
 
-header {
-  background-color: var(--mau-xanh-dam);
+.contact-card {
+  background-color: var(--color-bg-card);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: var(--shadow-card);
+}
+
+.card-header {
+  background-color: var(--color-primary);
   color: #FFFFFF;
   padding: 20px 26px;
 }
 
-header h1 {
+.card-header h1 {
   font-size: 20px;
   margin: 0 0 6px;
 }
 
-header p {
+.card-header p {
   font-size: 13px;
   margin: 0;
-  opacity: 0.9;
+  opacity: 0.92;
 }
 
-form {
+.contact-form {
   padding: 22px 26px 26px;
 }
 
-.dong-2-cot {
+.form-row {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 16px;
 }
 
-.o-nhap {
+.form-group {
   margin-bottom: 16px;
 }
 
-.o-nhap label {
+.form-group label {
   display: block;
   font-size: 13px;
-  font-weight: bold;
-  color: #334155;
+  font-weight: 700;
+  color: var(--color-label);
   margin-bottom: 6px;
 }
 
-.o-nhap input,
-.o-nhap select,
-.o-nhap textarea {
+.form-group input,
+.form-group select,
+.form-group textarea {
   width: 100%;
-  box-sizing: border-box;
   padding: 9px 12px;
-  border: 1px solid var(--mau-vien);
+  border: 1px solid var(--color-border);
   border-radius: 6px;
   font-size: 14px;
   font-family: inherit;
+  color: var(--color-text);
+  background-color: var(--color-bg-input);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
-.o-nhap input:focus,
-.o-nhap select:focus,
-.o-nhap textarea:focus {
-  outline: 2px solid var(--mau-xanh-dam);
-  border-color: var(--mau-xanh-dam);
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: 2px solid var(--color-primary);
+  border-color: var(--color-primary);
 }
 
-textarea {
+.form-group textarea {
   resize: vertical;
 }
 
-.dong-dong-y {
+.checkbox-row {
   display: flex;
   align-items: center;
   justify-content: center;
   gap: 10px;
   margin: 4px 0 18px;
   font-size: 13px;
-  color: #334155;
+  color: var(--color-label);
 }
 
-.dong-nut {
+.checkbox-row input[type="checkbox"] {
+  accent-color: var(--color-primary);
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+
+.checkbox-row label {
+  cursor: pointer;
+}
+
+.button-row {
   display: flex;
   gap: 12px;
 }
 
-.dong-nut button {
+.button-row button {
   border: none;
   border-radius: 6px;
   padding: 10px 20px;
   font-size: 14px;
+  font-weight: 600;
   cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.15s ease;
 }
 
-.dong-nut button[type="submit"] {
-  background-color: var(--mau-xanh-dam);
+.button-row button:hover {
+  transform: translateY(-1px);
+}
+
+.btn-submit {
+  background-color: var(--color-primary);
   color: #FFFFFF;
 }
 
-.dong-nut button[type="reset"] {
-  background-color: var(--mau-nen-nut-phu);
-  color: #334155;
+.btn-submit:hover {
+  background-color: var(--color-primary-hover);
+}
+
+.btn-reset {
+  background-color: var(--color-btn-secondary);
+  color: var(--color-label);
+}
+
+.btn-reset:hover {
+  background-color: var(--color-btn-secondary-hover);
+}
+
+.page-footer {
+  margin-top: 16px;
+  text-align: center;
+  font-size: 12.5px;
+  color: var(--color-muted);
 }
 
 @media (max-width: 600px) {
-  .dong-2-cot {
+  body {
+    padding: 16px 8px;
+  }
+
+  .contact-form {
+    padding: 18px;
+  }
+
+  .form-row {
     grid-template-columns: 1fr;
     gap: 0;
+  }
+
+  .button-row {
+    flex-direction: column;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-primary: #14B8A6;
+    --color-primary-hover: #0D9488;
+    --color-border: #334155;
+    --color-btn-secondary: #334155;
+    --color-btn-secondary-hover: #475569;
+    --color-bg-page: #0F172A;
+    --color-bg-card: #1E293B;
+    --color-bg-input: #0F172A;
+    --color-text: #F1F5F9;
+    --color-label: #CBD5E1;
+    --color-muted: #94A3B8;
+  }
+
+  .card-header {
+    background-color: #0F766E;
+  }
+
+  .btn-submit {
+    background-color: #0F766E;
+  }
+
+  .btn-submit:hover {
+    background-color: #0D9488;
   }
 }
