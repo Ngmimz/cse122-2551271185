@@ -10,7 +10,7 @@ ex12/
 ├── css/
 │   └── style.css
 ├── js/
-│   └── main.js
+│   └── script.js
 ├── images/
 │   └── Nen.gif
 ├── screenshots/
