@@ -10,7 +10,7 @@ ex20/
 ├── css/
 │   └── style.css
 ├── js/
-│   └── main.js
+│   └── script.js
 ├── images/
 │   └── hoahong.gif
 ├── screenshots/
