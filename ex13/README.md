@@ -10,7 +10,7 @@ ex13/
 ├── css/
 │   └── style.css
 ├── js/
-│   └── main.js
+│   └── script.js
 ├── images/
 │   ├── 00.gif ... 09.gif
 │   └── haicham.gif
