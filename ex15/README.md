@@ -10,7 +10,7 @@ ex15/
 ├── css/
 │   └── style.css
 ├── js/
-│   └── main.js
+│   └── script.js
 ├── screenshots/
 │   ├── demo.png
 │   └── demo-dark.png
