@@ -10,7 +10,7 @@ ex21/
 ├── css/
 │   └── style.css
 ├── js/
-│   └── main.js
+│   └── script.js
 ├── images/
 │   ├── LogoTT.gif
 │   ├── Nen_banner.jpg
