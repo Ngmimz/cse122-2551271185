@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Bài 27 - Trang Danh lam thắng cảnh sử dụng Card, Modal và Accordion của Bootstrap 6.">
+  <title>Bài 27 — Danh lam thắng cảnh (Bootstrap 6)</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body class="bg-light py-4">
+  <main class="container">
+    <header class="text-center mb-4">
+      <h1 class="fw-bold fg-danger scenic-heading">Danh lam thắng cảnh</h1>
+    </header>
+
+    <section class="row g-4 mb-4" aria-label="Danh sách 3 danh lam thắng cảnh">
+      <div class="col-12 sm:col-6 lg:col-4">
+        <article class="card h-100 shadow-sm scenic-card">
+          <img
+            src="images/2-son-doong.jpg"
+            class="card-img-top scenic-img"
+            alt="Hang Sơn Đoòng"
+            width="768"
+            height="1024"
+          >
+          <div class="card-body d-flex flex-column">
+            <h2 class="card-title h5 fw-bold">Hang Sơn Đoòng</h2>
+            <p class="card-text text-secondary flex-grow-1">Hang động tự nhiên lớn nhất thế giới.</p>
+            <button
+              type="button"
+              class="btn btn-solid theme-danger w-100 mt-auto btn-detail"
+              data-bs-toggle="modal"
+              data-bs-target="#detailModal"
+              data-title="Hang Sơn Đoòng"
+              data-location="Quảng Bình"
+              data-desc="Hang Sơn Đoòng nằm trong quần thể Vườn quốc gia Phong Nha – Kẻ Bàng, có hệ sinh thái rừng nguyên sinh và sông ngầm độc đáo bên trong lòng hang."
+              data-img="images/2-son-doong.jpg"
+            >
+              Chi tiết
+            </button>
+          </div>
+        </article>
+      </div>
+
+      <div class="col-12 sm:col-6 lg:col-4">
+        <article class="card h-100 shadow-sm scenic-card">
+          <img
+            src="images/5-mekong.jpg"
+            class="card-img-top scenic-img"
+            alt="Đồng bằng sông Cửu Long"
+            width="1280"
+            height="853"
+          >
+          <div class="card-body d-flex flex-column">
+            <h2 class="card-title h5 fw-bold">ĐBSCL</h2>
+            <p class="card-text text-secondary flex-grow-1">Miệt vườn sông nước trù phú.</p>
+            <button
+              type="button"
+              class="btn btn-solid theme-danger w-100 mt-auto btn-detail"
+              data-bs-toggle="modal"
+              data-bs-target="#detailModal"
+              data-title="Đồng bằng sông Cửu Long (ĐBSCL)"
+              data-location="Miền Tây Nam Bộ"
+              data-desc="Nổi tiếng với chợ nổi Cái Răng, miệt vườn cây trái bốn mùa, ẩm thực dân dã và không gian văn hóa đờn ca tài tử đặc sắc."
+              data-img="images/5-mekong.jpg"
+            >
+              Chi tiết
+            </button>
+          </div>
+        </article>
+      </div>
+
+      <div class="col-12 sm:col-6 lg:col-4">
+        <article class="card h-100 shadow-sm scenic-card">
+          <img
+            src="images/6-phong-nha.jpg"
+            class="card-img-top scenic-img"
+            alt="Động Phong Nha"
+            width="1280"
+            height="763"
+          >
+          <div class="card-body d-flex flex-column">
+            <h2 class="card-title h5 fw-bold">Động Phong Nha</h2>
+            <p class="card-text text-secondary flex-grow-1">Hệ thống hang động kỳ vĩ.</p>
+            <button
+              type="button"
+              class="btn btn-solid theme-danger w-100 mt-auto btn-detail"
+              data-bs-toggle="modal"
+              data-bs-target="#detailModal"
+              data-title="Động Phong Nha"
+              data-location="Quảng Bình"
+              data-desc="Di sản thiên nhiên thế giới được UNESCO công nhận, nổi bật với dòng sông ngầm dài và hệ thống thạch nhũ muôn hình vạn trạng."
+              data-img="images/6-phong-nha.jpg"
+            >
+              Chi tiết
+            </button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section aria-label="Thông tin hữu ích cho chuyến đi">
+      <div class="accordion shadow-sm" id="travelAccordion">
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingOne">
+            <button
+              class="accordion-button"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#collapseOne"
+              aria-expanded="true"
+              aria-controls="collapseOne"
+            >
+              Kinh nghiệm du lịch
+            </button>
+          </h2>
+          <div
+            id="collapseOne"
+            class="accordion-collapse collapse show"
+            aria-labelledby="headingOne"
+            data-bs-parent="#travelAccordion"
+          >
+            <div class="accordion-body">
+              Chuẩn bị giấy tờ, đặt tour sớm, mang theo thuốc chống côn trùng.
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h2 class="accordion-header" id="headingTwo">
+            <button
+              class="accordion-button collapsed"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#collapseTwo"
+              aria-expanded="false"
+              aria-controls="collapseTwo"
+            >
+              Chi phí dự kiến
+            </button>
+          </h2>
+          <div
+            id="collapseTwo"
+            class="accordion-collapse collapse"
+            aria-labelledby="headingTwo"
+            data-bs-parent="#travelAccordion"
+          >
+            <div class="accordion-body">
+              Chi phí tham quan dao động từ 1.500.000 đ đến 5.000.000 đ tuỳ tuyến điểm, thời lượng và dịch vụ lưu trú.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal fade" id="detailModal" tabindex="-1" aria-labelledby="detailModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title fs-5 fw-bold fg-danger scenic-heading" id="detailModalLabel">Chi tiết địa danh</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Đóng"></button>
+        </div>
+        <div class="modal-body">
+          <img id="modal-img" src="images/2-son-doong.jpg" alt="" class="img-fluid rounded mb-3 modal-preview-img">
+          <p class="mb-1"><strong>Địa điểm:</strong> <span id="modal-location">Quảng Bình</span></p>
+          <p id="modal-desc" class="text-secondary mb-0"></p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-outline theme-secondary" data-bs-dismiss="modal">Đóng</button>
+          <button type="button" class="btn btn-solid theme-danger" data-bs-dismiss="modal">Đặt ngay</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="text-center text-muted mt-4">
+    <small>&copy; 2026 Nguyễn Tiến Minh &mdash; MSSV: 2551271185 &mdash; Bootstrap 6</small>
+  </footer>
+
+  <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+</body>
+</html>
