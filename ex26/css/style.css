@@ -1,0 +1,8 @@
+.register-card {
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.register-card .card-header {
+  background-color: #157347 !important;
+}
