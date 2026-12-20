@@ -1,0 +1,36 @@
+.admin-sidebar {
+  width: 230px;
+  flex-shrink: 0;
+  background-color: #212529;
+  color: #FFFFFF;
+}
+
+.sidebar-brand span {
+  color: #FFFFFF;
+}
+
+.admin-sidebar .nav-link:not(.active) {
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.admin-sidebar .nav-link:not(.active):hover {
+  color: #FFFFFF;
+}
+
+.stat-progress {
+  height: 6px;
+}
+
+.stat-card {
+  transition: transform 0.2s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-2px);
+}
+
+@media (max-width: 991.98px) {
+  .admin-sidebar {
+    width: 100%;
+  }
+}
