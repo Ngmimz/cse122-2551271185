@@ -1,0 +1,43 @@
+.scenic-heading {
+  color: var(--bs-danger, #dc3545);
+}
+
+.scenic-img {
+  height: 185px;
+  object-fit: cover;
+}
+
+.scenic-card {
+  border-radius: 10px;
+  overflow: hidden;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.scenic-card:hover {
+  transform: translateY(-4px);
+}
+
+.modal-preview-img {
+  width: 100%;
+  max-height: 240px;
+  object-fit: cover;
+}
+
+.accordion-button {
+  width: 100%;
+  text-align: left;
+  border: none;
+  background-color: #E7F1FF;
+  color: #052C65;
+  font-weight: 600;
+  padding: 1rem 1.25rem;
+}
+
+.accordion-button.collapsed {
+  background-color: #FFFFFF;
+  color: #212529;
+}
+
+.accordion-body {
+  padding: 1rem 1.25rem;
+}
