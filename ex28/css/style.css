@@ -1,0 +1,26 @@
+.page-heading {
+  color: var(--bs-primary, #0d6efd);
+}
+
+.carousel-img {
+  height: 360px;
+  object-fit: cover;
+}
+
+.carousel-caption-overlay {
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0));
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 28px 16px 36px;
+}
+
+@media (max-width: 576px) {
+  .page-heading {
+  color: var(--bs-primary, #0d6efd);
+}
+
+.carousel-img {
+    height: 240px;
+  }
+}
