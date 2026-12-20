@@ -1,0 +1,8 @@
+{
+  "name": "cse122-ex27",
+  "version": "1.0.0",
+  "description": "Bài 27 - Trang Danh lam thắng cảnh với Card, Modal & Accordion bằng Bootstrap 6",
+  "main": "index.html",
+  "author": "Nguyễn Tiến Minh (2551271185)",
+  "license": "MIT"
+}
