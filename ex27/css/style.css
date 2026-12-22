@@ -1,43 +1,33 @@
-.scenic-heading {
-  color: var(--bs-danger, #dc3545);
+:root {
+  --card-img-height: 175px;
+  --card-radius: 10px;
+  --card-hover-shadow: 0 12px 24px rgba(0, 0, 0, 0.12);
 }
 
-.scenic-img {
-  height: 185px;
+.card-img-top {
+  height: var(--card-img-height);
   object-fit: cover;
 }
 
 .scenic-card {
-  border-radius: 10px;
+  border-radius: var(--card-radius);
   overflow: hidden;
   transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 
 .scenic-card:hover {
   transform: translateY(-4px);
+  box-shadow: var(--card-hover-shadow);
 }
 
-.modal-preview-img {
-  width: 100%;
-  max-height: 240px;
-  object-fit: cover;
+@media (max-width: 768px) {
+  :root {
+    --card-img-height: 190px;
+  }
 }
 
-.accordion-button {
-  width: 100%;
-  text-align: left;
-  border: none;
-  background-color: #E7F1FF;
-  color: #052C65;
-  font-weight: 600;
-  padding: 1rem 1.25rem;
-}
-
-.accordion-button.collapsed {
-  background-color: #FFFFFF;
-  color: #212529;
-}
-
-.accordion-body {
-  padding: 1rem 1.25rem;
+@media (prefers-color-scheme: dark) {
+  :root {
+    --card-hover-shadow: 0 12px 24px rgba(0, 0, 0, 0.45);
+  }
 }
