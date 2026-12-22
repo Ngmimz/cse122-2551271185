@@ -1,8 +1,59 @@
-.register-card {
-  border-radius: 12px;
+:root {
+  --club-card-max-width: 720px;
+  --club-radius: 12px;
+  --club-error-color: #DC2626;
+}
+
+.club-card {
+  max-width: var(--club-card-max-width);
+  border-radius: var(--club-radius);
   overflow: hidden;
 }
 
-.register-card .card-header {
-  background-color: #157347 !important;
+.skill-fieldset {
+  border: none;
+  padding: 0;
+  margin: 0;
+}
+
+.skill-fieldset legend {
+  font-size: 0.95rem;
+  margin-bottom: 0.5rem;
+}
+
+.skill-group {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.skill-option,
+.pledge-option {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+}
+
+.invalid-feedback {
+  display: none;
+  color: var(--club-error-color);
+  font-size: 0.85rem;
+  margin-top: 0.25rem;
+}
+
+.is-validated .form-control:invalid + .invalid-feedback,
+.is-validated .pledge-option:has(.check:invalid) + .invalid-feedback {
+  display: block;
+}
+
+@media (max-width: 768px) {
+  .club-card .card-body {
+    padding: 1.5rem;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --club-error-color: #F87171;
+  }
 }
