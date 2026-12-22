@@ -1,7 +1,7 @@
-# Bài 28 — Carousel & Tabs (Bootstrap 6)
+# Bài 28 — Carousel Overlay & Tabs (Bootstrap 6)
 
 ## Mô tả
-Trang **Khám phá điểm đến** sử dụng **Bootstrap 6 (`v6.0.0-alpha.2`)** với thành phần trình chiếu ảnh tự động `Carousel` (3 slide kèm chú thích, nút điều hướng và thanh chỉ báo) cùng hệ thống chuyển tab `nav-pills` (*Giới thiệu*, *Lịch trình*, *Chi phí*) không cần tải lại trang.
+Trang **Khám phá điểm đến** xây dựng theo chuẩn **Bootstrap 6 (`v6.0.0-alpha.2`)** với thành phần trình chiếu ảnh tự động `div#trinh.carousel.carousel-overlay.slide` (`data-bs-autoplay="true"`, hàng điều khiển `.carousel-overlay-controls` gồm nút `prev`/`next` và thanh chỉ mục `.carousel-indicators`, 3 slide: Vịnh Hạ Long, Hang Sơn Đoòng, Thác Bản Giốc) cùng bộ chuyển tab `nav-pills` (`#t1`, `#t2`, `#t3`).
 
 ## Cấu trúc thư mục
 ```text
@@ -12,8 +12,7 @@ ex28/
 ├── images/
 │   ├── 1-vinh-ha-long.jpg
 │   ├── 2-son-doong.jpg
-│   ├── 3-thac-ban-gioc.jpg
-│   └── 6-phong-nha.jpg
+│   └── 3-thac-ban-gioc.jpg
 ├── screenshots/
 │   └── demo.png
 ├── package.json
@@ -25,16 +24,16 @@ ex28/
    ```bash
    git clone https://github.com/Ngmimz/cse122-2551271185.git
    ```
-2. Mở tệp `ex28/index.html` trên trình duyệt.
-3. Dùng mũi tên trái/phải trên Carousel để chuyển ảnh và nhấn các tab bên dưới để xem nội dung.
+2. Mở tệp `ex28/index.html` trên trình duyệt hiện đại (hoặc chạy `npm start` trong thư mục `ex28`).
+3. Bấm nút `Trước` / `Tiếp`, thanh chỉ mục trên Carousel và 3 tab *Giới thiệu*, *Lịch trình*, *Chi phí* để kiểm tra tương tác.
 
 ## Công nghệ sử dụng
 - HTML5 ngữ nghĩa (`main`, `header`, `section`, `footer`)
-- **Bootstrap 6 (`6.0.0-alpha.2`)** (Carousel `data-bs-ride="carousel"`, Nav Pills & Tab Content)
-- CSS3 tùy biến (`height: 360px`, `object-fit: cover`, lớp phủ gradient chú thích)
+- **Bootstrap 6 (`6.0.0-alpha.2`)** (`carousel-overlay`, `carousel-overlay-controls`, `data-bs-autoplay="true"`, `nav-pills`, `data-bs-toggle="tab"`, `bg-1`, `bg-body`, `mt-9`, `p-7`)
+- CSS3 (`:root`, `.bg-1`, `.container { max-width: 900px; }`, `@media` responsive & dark mode)
 
 ## Ảnh chụp giao diện
-![Demo Bài 28](screenshots/demo.png)
+![Demo giao diện Bài 28 Carousel Overlay và Tabs Bootstrap 6 (1280x900)](screenshots/demo.png)
 
 ## Tác giả
 - **Họ và tên:** Nguyễn Tiến Minh
