@@ -1,22 +1,43 @@
 (function () {
   "use strict";
 
-  const form = document.getElementById("club-form");
-  const alertBox = document.getElementById("register-alert");
+  const form = document.getElementById("frmClb");
+  const ketQua = document.getElementById("ketQua");
+
+  if (!form || !ketQua) return;
 
   form.addEventListener("submit", function (event) {
     event.preventDefault();
+    form.classList.add("is-validated");
+
     if (!form.checkValidity()) {
       event.stopPropagation();
-      alertBox.classList.add("d-none");
-    } else {
-      alertBox.classList.remove("d-none");
+      ketQua.classList.add("d-none");
+      ketQua.textContent = "";
+      return;
     }
-    form.classList.add("was-validated");
+
+    const data = new FormData(form);
+    const hoTen = String(data.get("hoTen") || "").trim();
+    const maSv = String(data.get("maSv") || "").trim();
+    const lop = String(data.get("lop") || "").trim();
+    const kyNang = String(data.get("kn") || "").trim();
+
+    ketQua.textContent =
+      "Đăng ký thành công: " +
+      hoTen +
+      " (" +
+      maSv +
+      " - " +
+      lop +
+      ") | Kỹ năng: " +
+      kyNang;
+    ketQua.classList.remove("d-none");
   });
 
   form.addEventListener("reset", function () {
-    form.classList.remove("was-validated");
-    alertBox.classList.add("d-none");
+    form.classList.remove("is-validated");
+    ketQua.classList.add("d-none");
+    ketQua.textContent = "";
   });
 })();
