@@ -1,4 +1,34 @@
-.table thead th {
+:root {
+  --ex29-bg: #F8FAFC;
+  --ex29-surface: #FFFFFF;
+  --ex29-border: #E2E8F0;
+  --ex29-text: #1E293B;
+  --ex29-head-bg: #1E293B;
+  --ex29-head-text: #F8FAFC;
+}
+
+.bg-1 {
+  background-color: var(--ex29-bg);
+  color: var(--ex29-text);
+}
+
+.score-card {
+  border-radius: 12px;
+  border: 1px solid var(--ex29-border);
+  background-color: var(--ex29-surface);
+}
+
+.table-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.table thead[data-bs-theme="dark"] th {
+  background-color: var(--ex29-head-bg);
+  color: var(--ex29-head-text);
   padding-top: 0.85rem;
   padding-bottom: 0.85rem;
 }
@@ -6,4 +36,37 @@
 .table tbody td {
   padding-top: 0.75rem;
   padding-bottom: 0.75rem;
+}
+
+.pagination-nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@media (max-width: 576px) {
+  .score-card .card-body {
+    padding: 1.25rem;
+  }
+
+  .table th,
+  .table td {
+    padding: 0.55rem 0.5rem;
+    font-size: 0.88rem;
+  }
+
+  .col-class {
+    display: none;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ex29-bg: #0F172A;
+    --ex29-surface: #1E293B;
+    --ex29-border: #334155;
+    --ex29-text: #F1F5F9;
+    --ex29-head-bg: #0B1120;
+    --ex29-head-text: #F8FAFC;
+  }
 }
