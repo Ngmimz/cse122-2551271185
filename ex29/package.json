@@ -1,8 +1,14 @@
 {
   "name": "cse122-ex29",
   "version": "1.0.0",
-  "description": "Bài 29 - Bảng dữ liệu & Phân trang bằng Bootstrap 6",
+  "description": "Bài 29 - Bảng kết quả học tập & Phân trang bằng Bootstrap 6",
   "main": "index.html",
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "dependencies": {
+    "bootstrap": "6.0.0-alpha.2"
+  },
   "author": "Nguyễn Tiến Minh (2551271185)",
   "license": "MIT"
 }
